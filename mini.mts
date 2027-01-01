@@ -1,9 +1,5 @@
 export const holidays = [
   {
-    date: '2027-01-01',
-    name: '元日'
-  },
-  {
     date: '2027-01-11',
     name: '成人の日'
   },
